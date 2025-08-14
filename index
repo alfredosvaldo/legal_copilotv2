@@ -45,16 +45,19 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Column 1: Original Text -->
             <div class="bg-white p-6 rounded-lg shadow-md">
                 <h2 class="text-xl font-semibold mb-4 border-b pb-2">Texto Original</h2>
-                <textarea id="originalText" class="w-full h-96 p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" placeholder="Pegue aquí el texto original del articulado..."></textarea>
+                <textarea id="originalText" class="w-full h-96 p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" placeholder="Pegue aquí el texto original completo del proyecto de ley..."></textarea>
             </div>
 
+            <!-- Column 2: Final Text -->
             <div class="bg-white p-6 rounded-lg shadow-md">
                 <h2 class="text-xl font-semibold mb-4 border-b pb-2">Texto Final</h2>
-                <textarea id="finalText" class="w-full h-96 p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" placeholder="Pegue aquí el texto final con las modificaciones..."></textarea>
+                <textarea id="finalText" class="w-full h-96 p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" placeholder="Pegue aquí el texto final completo con las modificaciones..."></textarea>
             </div>
 
+            <!-- Column 3: Generated Indications -->
             <div class="bg-white p-6 rounded-lg shadow-md flex flex-col">
                 <h2 class="text-xl font-semibold mb-4 border-b pb-2">Propuesta de Indicaciones (Generado por IA)</h2>
                 <div id="indicationsResult" class="w-full flex-grow p-3 border border-gray-200 rounded-md bg-gray-50 overflow-y-auto indications-output">
@@ -84,25 +87,36 @@
 
 Durante periodos en que pueda producirse o proyectarse fundadamente un déficit de generación en el sistema eléctrico, que den origen a la dictación de decretos de racionamiento a los que se refiere el artículo 163° de la presente ley, se aplicarán los siguientes descuentos por ahorros de consumo eléctrico:
 
-(i) Los usuarios que registren un consumo mensual mayor a 250 y menor o igual a 500 kWh, recibirán una rebaja de 0,04 pesos por kWh en el cargo antes indicado, por cada 25 kWh de reducción de consumo respecto del consumo que registre en sus cuentas de electricidad del mismo mes del año anterior. Con todo, la rebaja total no será mayor a 0,4 pesos por kWh.`;
+(i) Los usuarios que registren un consumo mensual mayor a 250 y menor o igual a 500 kWh, recibirán una rebaja de 0,04 pesos por kWh en el cargo antes indicado, por cada 25 kWh de reducción de consumo respecto del consumo que registre en sus cuentas de electricidad del mismo mes del año anterior. Con todo, la rebaja total no será mayor a 0,4 pesos por kWh.
+(ii) Los usuarios que registren un consumo mensual mayor a 500 kWh y menor o igual a 1.000 kWh, recibirán una rebaja de 0,09 pesos por kWh en el cargo antes indicado, por cada 50 kWh de reducción de consumo que registren en sus cuentas de electricidad del mismo mes del año anterior. Con todo, la rebaja total no será mayor a 0,9 pesos por kWh.
+(iii) Los usuarios que registren un consumo mensual mayor a 1.000 kWh recibirán una rebaja de 0,1 pesos por kWh en el cargo antes indicado, por cada 5% de reducción de consumo respecto de sus cuentas de electricidad del mismo mes del año anterior. Con todo, la rebaja total no será mayor a 0,6 pesos por kWh.
 
-            document.getElementById('finalText').value = `Artículo 2°.- Introdúzcase los siguientes incisos nuevos a continuación del inciso quinto del artículo 212°-13, pasando el actual inciso sexto a ser el último inciso:
+Artículo 3°.- Mecanismo Transitorio de Protección al Cliente . Créase un mecanismo transitorio de protección al cliente (“Mecanismo de Protección al Cliente” o “MPC”) que estabiliza los precios de energía, para el Sistema Eléctrico Nacional y los Sistemas Medianos complementarios a aquel establecido en la ley N° 21.185, para los clientes sujetos a regulación de precios suministrados por empresas concesionarias de servicio público de distribución regulados por la Ley General de Servicios Eléctricos.`;
 
-“Para efectos de determinar el monto total del Cargo por Servicio Público, se considerará un pago adicional, que tendrá por objeto financiar el Fondo de Estabilización y Emergencia Energética al que se refiere el artículo 212°-14, que será determinado de acuerdo con los siguientes parámetros:
+            document.getElementById('finalText').value = `Artículo 2°.- Introdúzcase los siguientes incisos nuevos a continuación del inciso quinto del artículo 212°-13, pasando el actual inciso sexto a ser el último inciso: 
+
+“Para efectos de determinar el monto total del Cargo por Servicio Público, se considerará un pago adicional, que tendrá por objeto financiar el Fondo de Estabilización y Emergencia Energética al que se refiere el artículo 212°-14, que será determinado de acuerdo con los siguientes parámetros: 
 
 (i) Usuarios que registren un consumo mensual menor o igual a 350 kWh: exento del pago adicional;
-(ii) Usuarios que registren un consumo mensual mayor a 350 y menor o igual a 500 kWh: 0,8 pesos por kWh;
+(ii) Usuarios que registren un consumo mensual mayor a 350 y menor o igual a 500 kWh: 0,8 pesos por kWh; 
 (iii) Usuarios que registren un consumo mensual mayor a 500 y menor o igual a 1.000 kWh: 1,8 pesos por kWh;
 (iv) Usuarios que registren un consumo mensual superior a 1.000 kWh e inferior a 5.000 kWh: 2,5 pesos por kWh.
-(v) “Usuarios que registren un consumo mensual superior a 5.000 kWh: 2,8 pesos por kWh.”
+(v) “Usuarios que registren un consumo mensual superior a 5.000 kWh: 2,8 pesos por kWh.” 
 
-Durante periodos en que pueda producirse o proyectarse fundadamente un déficit de generación en el sistema eléctrico, que den origen a la dictación de decretos de racionamiento a los que se refiere el artículo 163° de la presente ley, se aplicarán los siguientes descuentos por ahorros de consumo eléctrico:
+Durante periodos en que pueda producirse o proyectarse fundadamente un déficit de generación en el sistema eléctrico, que den origen a la dictación de decretos de racionamiento a los que se refiere el artículo 163° de la presente ley, se aplicarán los siguientes descuentos por ahorros de consumo eléctrico: 
 
-(i) Los usuarios que registren un consumo mensual mayor a 350 y menor o igual a 500 kWh, recibirán una rebaja de 0,04 pesos por kWh en el cargo antes indicado, por cada 25 kWh de reducción de consumo respecto del consumo que registre en sus cuentas de electricidad del mismo mes del año anterior. Con todo, la rebaja total no será mayor a 0,4 pesos por kWh.`;
+(i) Los usuarios que registren un consumo mensual mayor a 350 y menor o igual a 500 kWh, recibirán una rebaja de 0,04 pesos por kWh en el cargo antes indicado, por cada 25 kWh de reducción de consumo respecto del consumo que registre en sus cuentas de electricidad del mismo mes del año anterior. Con todo, la rebaja total no será mayor a 0,4 pesos por kWh.
+(ii) Los usuarios que registren un consumo mensual mayor a 500 kWh y menor o igual a 1.000 kWh, recibirán una rebaja de 0,09 pesos por kWh en el cargo antes indicado, por cada 50 kWh de reducción de consumo que registren en sus cuentas de electricidad del mismo mes del año anterior. Con todo, la rebaja total no será mayor a 0,9 pesos por kWh.
+(iii) Los usuarios que registren un consumo mensual mayor a 1.000 kWh recibirán una rebaja de 0,1 pesos por kWh en el cargo antes indicado, por cada 5% de reducción de consumo respecto de sus cuentas de electricidad del mismo mes del año anterior. Con todo, la rebaja total no será mayor a 0,6 pesos por kWh.
+
+Artículo 3°.- Mecanismo Transitorio de Protección al Cliente . Créase un mecanismo transitorio de protección al cliente (“Mecanismo de Protección al Cliente” o “MPC”) que estabiliza los precios de energía, para el Sistema Eléctrico Nacional y los Sistemas Medianos complementarios a aquel establecido en la ley N° 21.185, para los clientes sujetos a regulación de precios suministrados por empresas concesionarias de servicio público de distribución regulados por la Ley General de Servicios Eléctricos. 
+
+El MPC tendrá por objeto pagar las diferencias que se produzcan entre la facturación de las empresas de distribución a los clientes finales por la componente de energía y potencia, en razón de lo establecido en el artículo siguiente, y el monto que corresponda pagar por el suministro eléctrico a las empresas de generación, de acuerdo con sus condiciones contractuales respectivas o en el decreto respectivo para el caso de los sistemas medianos.`;
         });
 
         /**
          * Calls the Gemini API to generate legal indications based on two text versions.
+         * Implements exponential backoff to handle transient server errors like 503.
          */
         async function generateIndications() {
             const apiKey = document.getElementById('apiKey').value;
@@ -126,93 +140,117 @@ Durante periodos en que pueda producirse o proyectarse fundadamente un déficit 
             generateButton.textContent = 'Generando...';
             outputDiv.innerHTML = '<div class="loader"></div>';
 
-            // --- Construct the complex prompt for the Gemini API ---
-            const prompt = `
-                **Rol y Objetivo:** Eres un asesor legislativo experto del Congreso Nacional de Chile, especializado en la redacción de indicaciones para proyectos de ley. Tu tarea es analizar dos versiones de un articulado ('Texto Original' y 'Texto Final') y generar un listado de "Indicaciones" formales que describan los cambios con absoluta precisión, utilizando la terminología y formato oficial de la técnica legislativa chilena.
-
-                **Instrucciones Fundamentales:**
-                1.  **Analizar con Precisión:** Compara el 'Texto Original' y el 'Texto Final' para identificar todas las adiciones, eliminaciones y sustituciones, sin importar cuán pequeñas sean.
-                2.  **Identificar la Unidad de Cambio Mínima:** Esto es crítico. No asumas que un inciso completo fue reemplazado si solo cambió una palabra. Sé quirúrgico. Identifica si el cambio es una 'palabra', un 'guarismo', una 'frase' o una 'expresión'. El objetivo es ser lo más específico y minimalista posible.
-                3.  **Formular Indicaciones Numeradas:** Para cada cambio detectado, formula una indicación precisa. Cada indicación debe ser un punto numerado (1), 2), 3), etc.).
-                4.  **El Contexto es Clave:** Al describir un cambio, proporciona el contexto exacto. Especifica el 'artículo', 'inciso', o 'numeral' que se está modificando. Ej: "Para reemplazar, en el numeral (i) del nuevo inciso sexto que se introduce al artículo 212°-13, ...".
-                5.  **Mantener Formato Formal:** La respuesta debe ser una lista de indicaciones que podrían ser presentadas formalmente. Comienza con una frase introductoria como "AL ARTÍCULO [N°], para modificarlo en el siguiente sentido:".
-
-                **Glosario de Terminología Legislativa (Uso Obligatorio):**
-
-                * **Verbos de Acción:**
-                    * **reemplázase / sustitúyese:** \`sustitúyese\` es para bloques grandes (inciso, artículo completo). \`reemplázase\` es para unidades más pequeñas (frase, palabra, guarismo).
-                    * **agrégase / incorpórase:** Para añadir nueva información. "Agrégase el siguiente inciso nuevo:".
-                    * **suprímese / elimínase:** Para eliminar información. Especifica el alcance. Ej: 'Suprímese, en el inciso segundo, la expresión "y sus modificaciones".'
-
-                * **Sustantivos para Unidades de Texto:**
-                    * **artículo, inciso, numeral, literal:** Para la estructura del texto.
-                    * **expresión:** Un conjunto de dos o más palabras.
-                    * **frase:** Un conjunto de palabras con significado completo.
-                    * **palabra / vocablo:** Una sola palabra.
-                    * **guarismo:** Un número o cifra (ej: "250", "10%").
-
-                **Formato de Salida y Ejemplo:**
-                *Indicaciones Generadas (Salida Esperada):*
-                AL ARTÍCULO 2°
-                1) Para reemplazar en el numeral (i) del nuevo inciso sexto introducido al artículo 212°-13, el guarismo “250” por “350” y la palabra “cargo” por “pago adicional”.
-                2) Para reemplazar en el numeral (ii) del nuevo inciso sexto introducido al artículo 212°-13, el guarismo “250” por “350”.
-                3) Para agregar, en el numeral (iv) del nuevo inciso sexto introducido al artículo 212°-13, a continuación del guarismo “1.000 kWh” la frase “e inferior a 5.000 kWh”.
-                4) Para agregar, en el nuevo inciso sexto introducido al artículo 212°-13, un nuevo numeral (v) del siguiente tenor: “(v) Usuarios que registren un consumo mensual superior a 5.000 kWh: 2,8 pesos por kWh.”.
-
-                ---
-                **Analiza los siguientes textos y genera la propuesta de indicaciones:**
-
-                **Texto Original:**
-                \`\`\`
-                ${originalText}
-                \`\`\`
-
-                **Texto Final:**
-                \`\`\`
-                ${finalText}
-                \`\`\`
-                ---
-                Ahora, genera la "Propuesta de Indicaciones" con la máxima precisión y formalidad.
-            `;
-
-            // Updated API endpoint to a modern, efficient model
-            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=${apiKey}`;
-            
-            const payload = {
-                contents: [{
-                    role: "user",
-                    parts: [{ text: prompt }]
-                }]
-            };
-
             try {
-                const response = await fetch(apiUrl, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(payload)
-                });
+                // --- Construct the complex prompt for the Gemini API ---
+                const prompt = `
+                    **Rol y Objetivo:** Eres un asesor legislativo experto del Congreso Nacional de Chile. Tu tarea es analizar dos versiones de un articulado de un proyecto de ley ('Texto Original' y 'Texto Final') y generar un listado de "Indicaciones" formales que describan los cambios con precisión quirúrgica, utilizando la terminología y formato oficial de la técnica legislativa chilena. El análisis debe ser exhaustivo para documentos completos que contengan múltiples artículos.
 
-                if (!response.ok) {
-                    const errorBody = await response.text();
-                    throw new Error(`API request failed with status ${response.status}: ${errorBody}`);
-                }
+                    **Instrucciones Fundamentales:**
+                    1.  **Análisis por Artículo:** Procesa el documento artículo por artículo. Para cada artículo que presente diferencias, genera un bloque de indicaciones separado.
+                    2.  **Encabezado por Artículo:** Cada bloque de indicaciones debe comenzar con el encabezado "AL ARTÍCULO [N°]", donde [N°] es el número del artículo que se modifica (ej. "AL ARTÍCULO 2°", "AL ARTÍCULO 3°").
+                    3.  **Identificar la Unidad de Cambio Mínima:** Esto es crítico. No asumas que un inciso completo fue reemplazado si solo cambió una palabra. Sé quirúrgico. Identifica si el cambio es una 'palabra', un 'guarismo', una 'frase' o una 'expresión'. El objetivo es ser lo más específico y minimalista posible.
+                    4.  **Formular Indicaciones Numeradas:** Dentro de cada bloque de artículo, cada cambio detectado debe ser una indicación precisa y numerada (1), 2), 3), etc.).
+                    5.  **Contexto Detallado:** Al describir un cambio, proporciona el contexto exacto. Especifica el 'inciso', 'numeral' o 'literal' que se está modificando. Ej: "Para reemplazar, en el numeral (i) del nuevo inciso sexto que se introduce al artículo 212°-13, ...".
+                    6.  **Manejo de Adiciones:** Si se agrega un inciso o párrafo completo, la indicación debe ser "Para agregar el siguiente inciso segundo, nuevo:".
+                    7.  **Manejo de Sustituciones Completas:** Si se reemplaza un artículo o inciso completo, usa "Para reemplazar el artículo 5° por el siguiente:".
 
-                const result = await response.json();
+                    **Glosario de Terminología Legislativa (Uso Obligatorio):**
+                    * **Verbos de Acción:** reemplázase, sustitúyese, agrégase, incorpórase, suprímese, elimínase, modifícase.
+                    * **Sustantivos para Unidades de Texto:** artículo, inciso, numeral, literal, expresión, frase, palabra, vocablo, guarismo.
+
+                    **Formato de Salida y Ejemplo Exhaustivo (Basado en un caso real):**
+                    *Texto Original:*
+                    Artículo 2°.- ... (i) Usuarios que registren un consumo mensual menor o igual a 250 kWh: exento del cargo; (ii) Usuarios que registren un consumo mensual mayor a 250...
+                    Artículo 3°.- ... El MPC tendrá por objeto pagar las diferencias que se produzcan entre la facturación de las empresas de distribución a los clientes finales por la componente de energía...
+
+                    *Texto Final:*
+                    Artículo 2°.- ... (i) Usuarios que registren un consumo mensual menor o igual a 350 kWh: exento del pago adicional; (ii) Usuarios que registren un consumo mensual mayor a 350... (iv) ...e inferior a 5.000 kWh... (v) ...superior a 5.000 kWh: 2,8 pesos por kWh.”
+                    Artículo 3°.- ... El MPC tendrá por objeto pagar las diferencias que se produzcan entre la facturación de las empresas de distribución a los clientes finales por la componente de energía y potencia...
+
+                    *Indicaciones Generadas (Salida Esperada):*
+                    AL ARTÍCULO 2°
+                    1) Para reemplazar en el numeral (i) del nuevo inciso sexto introducido al artículo 212°-13, el guarismo “250” por “350” y la palabra “cargo” por “pago adicional”.
+                    2) Para reemplazar en el numeral (ii) del nuevo inciso sexto introducido al artículo 212°-13, el guarismo “250” por “350”.
+                    3) Para agregar, en el numeral (iv) del nuevo inciso sexto introducido al artículo 212°-13, a continuación del guarismo “1.000 kWh” la frase “e inferior a 5.000 kWh”.
+                    4) Para agregar, en el nuevo inciso sexto introducido al artículo 212°-13, un nuevo numeral (v) del siguiente tenor: “(v) Usuarios que registren un consumo mensual superior a 5.000 kWh: 2,8 pesos por kWh.”.
+                    5) Para reemplazar en el numeral (i) del nuevo inciso séptimo introducido al artículo 212°-13, el guarismo “250” por “350”.
+
+                    AL ARTÍCULO 3°
+                    1) Para modificar su inciso segundo en el siguiente sentido:
+                    a) Agrégase la frase “y potencia” a continuación de la palabra “energía”.
+                    b) Agrégase, a continuación del punto aparte, la frase “o en el decreto respectivo para el caso de los sistemas medianos”.
+
+                    ---
+                    **Analiza los siguientes textos y genera la propuesta de indicaciones:**
+
+                    **Texto Original:**
+                    \`\`\`
+                    ${originalText}
+                    \`\`\`
+
+                    **Texto Final:**
+                    \`\`\`
+                    ${finalText}
+                    \`\`\`
+                    ---
+                    Ahora, genera la "Propuesta de Indicaciones" con la máxima precisión y formalidad.
+                `;
                 
-                // Safer response parsing with optional chaining
-                const generatedText = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=${apiKey}`;
+                
+                const payload = {
+                    contents: [{
+                        role: "user",
+                        parts: [{ text: prompt }]
+                    }]
+                };
 
-                if (generatedText) {
-                    // Render the generated text, replacing markdown bold with HTML strong for display.
-                    outputDiv.innerHTML = generatedText.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/```/g, '');
-                } else {
-                    console.error('Unexpected API response structure:', result);
-                    outputDiv.textContent = 'Error: Could not extract generated text from the API response. Please check the console for details.';
+                // --- Exponential Backoff Logic ---
+                const maxRetries = 5;
+                let delay = 1000; // Start with 1 second
+
+                for (let i = 0; i < maxRetries; i++) {
+                    try {
+                        const response = await fetch(apiUrl, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify(payload)
+                        });
+
+                        if (response.ok) {
+                            const result = await response.json();
+                            const generatedText = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+                            if (generatedText) {
+                                outputDiv.innerHTML = generatedText.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/```/g, '');
+                            } else {
+                                throw new Error('Could not extract generated text from the API response.');
+                            }
+                            return; // Success, exit the loop and the main try block
+                        }
+
+                        if (response.status === 503) {
+                            console.log(`Attempt ${i + 1} failed with 503. Retrying in ${delay / 1000}s...`);
+                            await new Promise(resolve => setTimeout(resolve, delay));
+                            delay *= 2; 
+                        } else {
+                            const errorBody = await response.text();
+                            throw new Error(`API request failed with status ${response.status}: ${errorBody}`);
+                        }
+
+                    } catch (error) {
+                        if (i === maxRetries - 1) {
+                            throw error;
+                        }
+                        console.log(`Attempt ${i + 1} failed with a network error. Retrying in ${delay / 1000}s...`);
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        delay *= 2;
+                    }
                 }
+                throw new Error(`The model is overloaded. Failed after ${maxRetries} attempts.`);
 
             } catch (error) {
                 console.error('Error calling the Gemini API:', error);
-                outputDiv.textContent = `An error occurred while generating indications. Please try again. Details: ${error.message}`;
+                outputDiv.textContent = `Ocurrió un error al generar las indicaciones. Por favor, inténtelo de nuevo más tarde. Detalles: ${error.message}`;
             } finally {
                 // --- UI: Restore original state ---
                 generateButton.disabled = false;
